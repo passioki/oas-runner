@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at_ms": 1795757995458,
-  "seq": 4,
+  "updated_at_ms": 1795865901569,
+  "seq": 5,
   "publisher": {
     "surface": "studio",
     "repo": "D:/test/workspace",
-    "commit": "69201c7",
+    "commit": "8269811",
     "version": "0.2.0",
     "dirty": true
   },
@@ -67,6 +67,40 @@
         "drag.asset",
         "with_params"
       ]
+    },
+    {
+      "event_id": "pkg-通用战斗-1-2bf290ac08b7",
+      "task_id": "通用战斗",
+      "task_name": "通用战斗_组队邀请方",
+      "kind": "task",
+      "task_version": 1,
+      "package_id": "pkg-通用战斗-1-2bf290ac08b7",
+      "package_file": "incoming/通用战斗_组队邀请方-v1.oaspkg",
+      "sha256": "92a1d963cbe7665df3ba422ab3dcdeefc5c2f6246b18cddbfc9c9e1b1a8288a8",
+      "size_bytes": 335231,
+      "published_at_ms": 1795865390684,
+      "source": {
+        "repo": "D:/test/workspace",
+        "commit": "8269811"
+      },
+      "min_engine": "0.2.0"
+    },
+    {
+      "event_id": "pkg-通用战斗_组队被邀请方-1-1807d7a8d682",
+      "task_id": "通用战斗_组队被邀请方",
+      "task_name": "通用战斗_组队被邀请方",
+      "kind": "task",
+      "task_version": 1,
+      "package_id": "pkg-通用战斗_组队被邀请方-1-1807d7a8d682",
+      "package_file": "incoming/通用战斗_组队被邀请方-v1.oaspkg",
+      "sha256": "ce5ab36216cc224aae60b4bd98cba571e0c5f504d89fdd1a7f605c0b47626b09",
+      "size_bytes": 335300,
+      "published_at_ms": 1795865395063,
+      "source": {
+        "repo": "D:/test/workspace",
+        "commit": "8269811"
+      },
+      "min_engine": "0.2.0"
     }
   ]
 }
